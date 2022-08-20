@@ -9,3 +9,5 @@
 * Pasta 'OpenGL Novo': Utilizando o GLAPP fornecido em aula para gerar uma figura de esfera a partir de TRIANGLES e MVP. Houve tentativa de adicionar textura nos pontos da figura, mas não deram certo. (textura salva na pasta 'texturas')
 
 * Arquivo 'cuboComTextura.py': Inserindo textura nas faces de um cubo feito a partir de QUADS. (textura salva na pasta 'texturas')
+
+### Todos os outros arquivos presentes nesse repositório foram exercícios feitos durante as aulas do curso.
